@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Profile</title>
+
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #d68bff, #ff9ed9);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        .profile-card {
+            background: white;
+            width: 350px;
+            text-align: center;
+            padding: 30px;
+            border-radius: 20px;
+            box-shadow: 0 8px 30px rgba(0,0,0,0.2);
+            animation: fadeIn 1s ease-in-out;
+            transition: transform 0.3s ease;
+        }
+
+        .profile-card:hover {
+            transform: scale(1.03);
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .profile-img {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            border: 4px solid #d68bff;
+            object-fit: cover;
+            margin-bottom: 15px;
+        }
+
+        .name {
+            margin: 10px 0 5px;
+            color: #6a0dad;
+            font-weight: bold;
+        }
+
+        .course {
+            color: #b676d6;
+            margin-bottom: 20px;
+        }
+
+        .about {
+            font-size: 14px;
+            color: #333;
+            margin-bottom: 20px;
+        }
+
+        .skills {
+            list-style: none;
+            padding: 0;
+            margin-bottom: 20px;
+        }
+
+        .skills li {
+            background: #bf74ff;
+            color: white;
+            padding: 10px;
+            margin: 6px 0;
+            border-radius: 8px;
+            font-size: 14px;
+            transition: 0.3s;
+        }
+
+        .skills li:hover {
+            background: #ff8ede;
+            transform: scale(1.08);
+        }
+
+        .contact {
+            font-size: 14px;
+            line-height: 1.6;
+            color: #333;
+        }
+
+        @media (max-width: 400px) {
+            .profile-card {
+                width: 90%;
+                padding: 20px;
+            }
+        }
+    </style>
+
+</head>
+<body>
+
+    <div class="profile-card">
+        <img src="profile.jpg" alt="Profile Picture" class="profile-img">
+
+        <h1 class="name">VALENTINO, JUSTINE B.</h1>
+        <h3 class="course">BSIT- 22011</h3>
+
+        <p class="about">
+            Hi! I’m <strong>TINE</strong>.  
+            Welcome to my personal web profile.  
+            I love learning new things and exploring creative ideas.
+        </p>
+
+        <h2 style="color:#6a0dad;">Skills</h2>
+        <ul class="skills">
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>Communication</li>
+            <li>Teamwork</li>
+        </ul>
+
+        <h2 style="color:#6a0dad;">Contact</h2>
+        <p class="contact">
+            Email: Valentinooo14o4@gmail.com <br>
+            Facebook: tine valentino
+        </p>
+    </div>
+
+</body>
+</html>
